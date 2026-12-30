@@ -27,21 +27,26 @@ export const cosplaySova = [
     },
     {
         id: 4,
+        src: "https://pbs.twimg.com/media/HVofTitW8AIdGB_?format=jpg&name=large",
+        alt: "cosplay de Sova",
+    },
+    {
+        id: 5,
         src: "https://pbs.twimg.com/media/GFLZ9YpaIAA1YJ2?format=jpg&name=4096x4096",
         alt: "selfie sova",
     },
     {
-        id: 5,
+        id: 6,
         src: "https://pbs.twimg.com/media/GeXXf0GWwAAbgw0?format=jpg&name=medium",
         alt: "makeup sova",
     },  
     {
-        id: 6,
+        id: 7,
         src: "https://pbs.twimg.com/media/HRNZ3kvWYAEv2Yr?format=jpg&name=medium",
         alt: "makeup sova",
     },  
     {
-        id: 7,
+        id: 8,
         src: "https://pbs.twimg.com/media/GjvrH9tWsAE_b8F?format=jpg&name=medium",
         alt: "san valentin sova",
     }, 
@@ -146,4 +151,4 @@ export default function Sova() {
       </section>
     </div>
   )
-}   
+}
